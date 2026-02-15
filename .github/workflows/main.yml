@@ -1,0 +1,12 @@
+name: Disable Test Workflow
+
+on:
+  push:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print message
+        run: echo "This workflow will be disabled soon"
